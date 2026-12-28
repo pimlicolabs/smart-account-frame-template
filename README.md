@@ -37,3 +37,15 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+
+## Environment variables
+
+Copy `.env.example` to `.env.local` and fill in the required values before running the app locally:
+
+```bash
+NEYNAR_API_KEY=
+PIMLICO_API_KEY=
+PRIVATE_KEY=
+```
+
+`PIMLICO_API_KEY` and `PRIVATE_KEY` are used to sponsor and sign user operations for the frame smart account, and `NEYNAR_API_KEY` is used to fetch the frame data.
